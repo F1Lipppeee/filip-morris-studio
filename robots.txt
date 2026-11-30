@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://by-filip-morris.vercel.app/sitemap.xml
